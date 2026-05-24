@@ -1,21 +1,40 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-TW">
 <head>
+    <meta charset="UTF-8">
+    <title>我的產品官網</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <nav>
         <a href="#home">首頁</a>
-        <a href="#about">產品介紹</a>
+        <a href="#product">產品介紹</a>
         <a href="#" onclick="showLogin()">會員登入</a>
     </nav>
 
-    <section id="home"><h1>歡迎來到我的產品</h1></section>
-    <section id="about"><h2>這是產品介紹區</h2></section>
+    <section id="home">
+        <h1>未來科技眼鏡</h1>
+        <p>引領潮流，定義你的視界。</p>
+    </section>
+    
+    <section id="product">
+        <h2>精選產品</h2>
+        <div class="card">
+            <h3>X-Vision 眼鏡</h3>
+            <p>價格：$9,999</p>
+            <button onclick="alert('已加入購物車！')">購買</button>
+        </div>
+    </section>
 
-    <div id="login-modal" style="display:none;">
-        <input type="text" id="username" placeholder="帳號">
-        <button onclick="login()">登入</button>
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <h3>會員登入</h3>
+            <p style="color: #666; font-size: 12px;">測試帳號: admin / 密碼: 123456</p>
+            <input type="text" id="username" placeholder="帳號"><br>
+            <input type="password" id="password" placeholder="密碼"><br><br>
+            <button onclick="login()">確認登入</button>
+            <button onclick="document.getElementById('login-modal').style.display='none'">關閉</button>
+        </div>
     </div>
 
     <script src="script.js"></script>
